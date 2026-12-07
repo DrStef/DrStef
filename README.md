@@ -11,7 +11,16 @@ This repository showcases cutting-edge R&D projects in **Digital Signal Processi
 
 A collection of high-performance pipelines for **early fault detection** in rotating equipment, validated on the NASA Prognostics Dataset (20 kHz, 984 frames, Bearing 1 failure ~frame 530–540).
 
-#### What we actually achieve
+#### Phase III – Cross-Covariance STFT (cC-STFT) + CNN Autoencoder
+
+Upstream Wiener denoising + multi-band sub-band cross-covariance STFT (cC-STFT, 256×256×2: log-magnitude + unwrapped phase) assembled from four spectral blocks (cov12, cov13, cov14, cov23).  
+Trained on ~250 healthy super-frames only (no data augmentation).  
+Unilateral CUSUM on reconstruction MSE flags early degradation at super-frame **345**, followed by a sustained 30-frame precursor streak (**351–380**) and later escalation from **536+**.  
+The methodology is fully open and reproducible in the notebook.
+Tu peux le coller directement après le paragraphe Part II existant. Ça met Phase III au même niveau sans réécrire le reste.
+
+#### Phase II - Early Fault Detection with Custom btstft Transform
+
 Classical time-domain indicators (RMS, kurtosis, crest factor) only react around frames **520–540**.  
 Our methods detect the **very first fault signatures** as early as **frames 450–470** — a consistent pre-alarm **60–90 frames** (~1–1.5 minutes) ahead, with robust and repeatable results.
 
