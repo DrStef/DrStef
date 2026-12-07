@@ -18,7 +18,13 @@ Trained on ~250 healthy super-frames only (no data augmentation).
 Unilateral CUSUM on reconstruction MSE flags early degradation at super-frame **345**, followed by a sustained 30-frame precursor streak (**351–380**) and later escalation from **536+**.  
 The methodology is fully open and reproducible in the notebook.
 
+<div align="center">
+ 
+|<p align="center"><img src="https://github.com/DrStef/Bearing-Fault-Early-Detection-with-Custom-DSP-Features_v01/blob/main/pictures/Scaled_cC_STFT_example.png" align="right" width="400px"/></p> |   <p align="center"><img src="https://github.com/DrStef/Bearing-Fault-Early-Detection-with-Custom-DSP-Features_v01/blob/main/pictures/MSE_loss_graphs.png "   align="right"  width="300px"/></p> |     <p align="center"><img src="https://github.com/DrStef/Bearing-Fault-Early-Detection-with-Custom-DSP-Features_v01/blob/main/pictures/CUSUM_MSE_v54.png"  align="right"  width="400px"/></p> |
+|:------:|:------:|:------:|
+| <p align="center"> <sub> <i> Two-channel $256 \times 256$ \texttt{cC-STFT} <br> (log-mag \& unwrapped phase) </i> </sub> </p>|  <p align="center"> <sub> <i> Reconstruction MSE across super-frames (healthy baseline band shown)</i> </sub> </p>| <p align="center"> <sub> <i> Unilateral CUSUM alert at 345, 30-frame streak 351--380, escalation at 536+ </i> </sub> </p>|
 
+</div>
 
 
 
