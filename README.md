@@ -188,7 +188,7 @@ An open-source numerical workflow for acoustic array design and spatial filterin
  </ul></ul>
  <br>
 
- - #### <ul>[Open Multi-Microphone Auralization for Wearable Beamforming (KEMAR + VR Headset)](https://github.com/DrStef/Acoustic_Beamforming_with_mesh2HRTF/blob/main/README.md)</ul>
+ - #### <ul>[Open Multi-Microphone Auralization for Wearable Beamforming (KEMAR + VR Headset)](https://github.com/DrStef/3DAuralization_Kemar_VRHeadset_mics1234_v001)</ul>
 <ul><ul>
 
 This repository provides realistic 4-channel speech + ambient noise mixtures for research on wearable microphone arrays (VR/AR headsets, smart glasses).
