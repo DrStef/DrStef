@@ -17,7 +17,14 @@ Upstream Wiener denoising + multi-band sub-band cross-covariance STFT (cC-STFT, 
 Trained on ~250 healthy super-frames only (no data augmentation).  
 Unilateral CUSUM on reconstruction MSE flags early degradation at super-frame **345**, followed by a sustained 30-frame precursor streak (**351–380**) and later escalation from **536+**.  
 The methodology is fully open and reproducible in the notebook.
-Tu peux le coller directement après le paragraphe Part II existant. Ça met Phase III au même niveau sans réécrire le reste.
+
+
+
+
+
+
+
+
 
 #### Phase II - Early Fault Detection with Custom btstft Transform
 
@@ -41,10 +48,13 @@ All code and precomputed data (.npy tensors) are open-source and reproducible. F
 - Any system where catching a fault days instead of minutes ahead saves millions
 <br>
 
-
+<div align="center">
+ 
 |<p align="center"><img src="https://github.com/DrStef/Bearing-Fault-Early-Detection-with-Custom-DSP-Features_v01/blob/main/pictures/FFT_Frame540_Bearing1_Wiener.png" align="right" width="400px"/></p> |   <p align="center"><img src="https://github.com/DrStef/Bearing-Fault-Early-Detection-with-Custom-DSP-Features_v01/blob/main/pictures/btstft_510.png "   align="right"  width="300px"/></p> |     <p align="center"><img src="https://github.com/DrStef/Bearing-Fault-Early-Detection-with-Custom-DSP-Features_v01/blob/main/pictures/cusum_test_mse.png"  align="right"  width="400px"/></p> |
 |:------:|:------:|:------:|
 | <p align="center"> <sub> <i> Magnitude FFT - Frame 540 early degradation <br> Raw v. Wiener denoised </i> </sub> </p>|  <p align="center"> <sub> <i> btstft transform Mag + Phase - Frame 510</i> </sub> </p>| <p align="center"> <sub> <i> Cusum on Test mse  (triggers alarm at frame 448)  </i> </sub> </p>|
+
+</div>
 
 </ul></ul>
 
