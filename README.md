@@ -22,7 +22,7 @@ The methodology is fully open and reproducible in the notebook.
  
 |<p align="center"><img src="https://github.com/DrStef/Bearing-Fault-Early-Detection-with-Custom-DSP-Features_v01/blob/main/pictures/Scaled_cC_STFT_example.png" align="right" width="400px"/></p> |   <p align="center"><img src="https://github.com/DrStef/Bearing-Fault-Early-Detection-with-Custom-DSP-Features_v01/blob/main/pictures/MSE_loss_graphs.png "   align="right"  width="300px"/></p> |     <p align="center"><img src="https://github.com/DrStef/Bearing-Fault-Early-Detection-with-Custom-DSP-Features_v01/blob/main/pictures/CUSUM_MSE_v54.png"  align="right"  width="400px"/></p> |
 |:------:|:------:|:------:|
-| <p align="center"> <sub> <i> Two-channel 256x256 cC-STFT <br> (log-mag \& unwrapped phase) </i> </sub> </p>|  <p align="center"> <sub> <i> Reconstruction MSE across super-frames (healthy baseline band shown)</i> </sub> </p>| <p align="center"> <sub> <i> Unilateral CUSUM alert at 345, 30-frame streak 351--380, escalation at 536+ </i> </sub> </p>|
+| <p align="center"> <sub> <i> Two-channel 256x256 cC-STFT <br> (log-mag \& unwrapped phase) </i> </sub> </p>|  <p align="center"> <sub> <i> Reconstruction MSE across super-frames (healthy baseline band shown)</i> </sub> </p>| <p align="center"> <sub> <i> Unilateral CUSUM alert at 345, <br> 30-frame streak 351--380, escalation at 536+ </i> </sub> </p>|
 
 </div>
 
