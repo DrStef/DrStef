@@ -73,7 +73,7 @@ An open-source numerical workflow for acoustic array design and spatial filterin
 
 <div align="center">
 
-| <img src="https://github.com/DrStef/KEMAR-VR_Headset_Acoustic_Beamforming_with_Mesh2HRTF/blob/main/pictures/Mesh_BEM_Kemar_VRHeadset.png" width="200px"/> |
+| <img src="https://github.com/DrStef/KEMAR-VR_Headset_Acoustic_Beamforming_with_Mesh2HRTF/blob/main/pictures/Mesh_BEM_Kemar_VRHeadset.png" width="300px"/> |
 |:---:|
 | *KEMAR + VR Headset — Boundary Element Model*<br>*Microphone array 1234 on the right side.* |
 
