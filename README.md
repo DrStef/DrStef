@@ -69,6 +69,20 @@ Focused exclusively on valves, this model enhances fault detection in challengin
 <ul><ul>
 An open-source numerical workflow for acoustic array design and spatial filtering on complex wearable geometries, combining boundary element methods (**Mesh2HRTF / NumCalc**) with a 4-microphone Minimum Variance Distortionless Response (**MVDR**) beamformer.
 
+
+
+<div align="center">
+
+| <img src="https://github.com/DrStef/KEMAR-VR_Headset_Acoustic_Beamforming_with_Mesh2HRTF/blob/main/pictures/Mesh_BEM_Kemar_VRHeadset.png" width="200px"/> |
+|:---:|
+| *KEMAR + VR Headset — Boundary Element Model*<br>*Microphone array 1234 on the right side.* |
+
+</div>
+
+
+
+
+
 ##### What we actually achieve
 
 * **Open BEM Validation:** Rigorous benchmarking of Burton–Miller collocation BEM against analytical plane-wave solutions (Morse & Ingard) on a $0.1\,\mathrm{m}$ rigid sphere, mapping discretization tolerances, quadrature errors ($\sim 0.3\,\mathrm{dB}$ low-frequency tilt), and optimal point-source standoffs ($2\,\mathrm{mm}$).
