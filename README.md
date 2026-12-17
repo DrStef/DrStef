@@ -36,6 +36,7 @@ An open-source numerical workflow for acoustic array design and spatial filterin
 * **Part I – BEM Solver Validation:** Sphere mesh analysis (5120 elements, Ico-5), ML-FMM cluster sizing, and point-source vs. piston trade-offs.
 * **Part II – KEMAR + VR Headset Beamforming:** Far-field transfer functions ($\mathbf{r}_{\mathrm{look}} = (1,0,0)\,\mathrm{m}$), 3D directivity balloons, and planar spatial aliasing analysis ($f_c \approx 6.86\,\mathrm{kHz}$ governed by $\lambda/2$ criteria).
 <br>
+
 *Note: The optimizer implementation is proprietary and omitted; meshes, computed TFs, and example evaluation patterns are fully open-source and reproducible.*
 
 ##### Applications
