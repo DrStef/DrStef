@@ -28,7 +28,7 @@ An open-source numerical workflow for acoustic array design and spatial filterin
 ##### What we actually achieve
 
 * **Open BEM Validation:** Rigorous benchmarking of Burton–Miller collocation BEM against analytical plane-wave solutions (Morse & Ingard) on a $0.1\,\mathrm{m}$ rigid sphere, mapping discretization tolerances, quadrature errors ($\sim 0.3\,\mathrm{dB}$ low-frequency tilt), and optimal point-source standoffs ($2\,\mathrm{mm}$).
-* **Wearable Array Simulation:** Integration of a KEMAR-style dummy with a generic VR headset to evaluate a 4-microphone end-fire array ($2.5\,\mathrm{cm}$ spacing) in the critical $100 Hz$–$8 kHz$ AR/VR audio band.
+* **Wearable Array Simulation:** Integration of a KEMAR-style dummy with a generic VR headset to evaluate a 4-microphone end-fire array ($2.5\,\mathrm{cm}$ spacing) in the critical 100 Hz – 8 kHz, AR/VR audio band.
 * **Robust Spatial Filtering:** Custom MVDR weights with adaptive white-noise gain (WNG) flooring ($-25\,\mathrm{dB}$ below $500\,\mathrm{Hz}$, ramping to $-30\,\mathrm{dB}$ above $1\,\mathrm{kHz}$) to suppress solver noise and stabilize directivity index (DI) performance.
 
 ##### Repository Structure
